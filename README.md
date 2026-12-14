@@ -42,17 +42,8 @@ Once the six core features were working properly, I added a few extra tools that
 - **SprintBot Study Coach (Offline, No API Key)**: A built-in study coach that reads your own dashboard numbers to answer questions like *"What should I study next?"* or *"Build me a 60-minute plan"* completely locally in the browser—no external API keys needed.
 - **Study DNA, StudyQuest & Weekly Report**: Shows your peak study weekday and habits, balanced XP/levels (capped at 90 minutes per session so it doesn't encourage overworking), and a printable PDF / `.txt` weekly summary.
 
----
 
-## Screenshots
 
-> *(Add your desktop and mobile screenshots here before submitting—for example inside a `screenshots/` folder)*
-
-- **Desktop Dashboard (Overview)** — Weekly hours, goal progress bar, smart alerts, subject bar chart, and 28-day heatmap
-- **Log Session & Saved History** — Form validation, confidence picker, search/date filters, and edit/delete controls
-- **Mobile View** — Compact bottom navigation bar and stacked session cards that fit neatly on a phone screen
-
----
 
 ## What I Worked On
 
