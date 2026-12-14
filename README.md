@@ -6,6 +6,8 @@ As a student, it's honestly really easy to spend hours studying and still have n
 
 There is **no login, no sign-up, and no backend server**. Anyone can open the live link and start using it right away on a laptop or a phone. Everything saves automatically inside your browser (`localStorage`), so even if you refresh the page or close the tab, it **never resets your page**—your study history, weekly goal, exams, active tab, Today's Study Plan duration, and Light/Dark theme stay right where you left them.
 
+https://flowstate-alpha-sooty.vercel.app live link no login or api needed
+
 If you want to see how the project came together step by step (including bugs I ran into and fixed), check out my [`DEVLOG.md`](./DEVLOG.md).
 
 ---
