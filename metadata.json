@@ -1,0 +1,6 @@
+{
+  "name": "FlowState — Smart Study Planner",
+  "description": "A local-first smart study planner that tracks study sessions, detects neglected subjects, paces weekly goals, and powers deep focus with zero sign-up.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
